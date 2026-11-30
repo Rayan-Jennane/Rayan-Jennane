@@ -1,16 +1,19 @@
-## Hi there 👋
+# Salut, moi c'est Rayan 
 
-<!--
-**Rayan-Jennane/Rayan-Jennane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant ingénieur à l'**ISEP** (Paris) — filière Informatique & Technologie Numérique.
+Je recherche une **alternance en Cybersécurité / Architecture SI** à partir de **septembre 2027**.
 
-Here are some ideas to get you started:
+##  En cours d'apprentissage
+- Linux (TryHackMe, OverTheWire)
+- Réseaux informatiques (Cisco NetAcad)
+- Bases de la cybersécurité
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Langages
+Python · JavaScript · SQL
+
+##  Projets
+- **[Extension Chrome de synchro vidéo](https://github.com/Rayan-Jennane/video_sync_extension)**
+- **[Jeu d'échecs en Python](https://github.com/arcreane/chessgame-isep)** — projet d'équipe en POO
+
+##  Contact
+[LinkedIn](https://www.linkedin.com/in/rayan-jennane-690317357/)
